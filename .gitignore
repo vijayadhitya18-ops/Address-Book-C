@@ -1,0 +1,8 @@
+# Local contact data (may contain personal information)
+contacts.txt
+
+# Compiled outputs
+address_book
+address_book.exe
+*.o
+*.out
